@@ -9,7 +9,7 @@ const Problems = () => {
     const [selectedTopics, setSelectedTopics] = useState([])
     const [selectedDifficulties, setSelectedDifficulties] = useState([])
 
-    const API_URL = import.meta.env.API_URL
+    const API_URL = import.meta.env.VITE_API_URL
     useEffect(() => {
         const fetchProblems = async () => {
             try {

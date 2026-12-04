@@ -14,7 +14,7 @@ const ManageProblems = () => {
 
     const role = localStorage.getItem("role")
 
-    const API_URL = import.meta.env.API_URL
+    const API_URL = import.meta.env.VITE_API_URL
     useEffect(() => {
         const fetchProblems = async () => {
             try {

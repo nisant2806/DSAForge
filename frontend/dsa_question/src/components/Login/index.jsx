@@ -8,6 +8,7 @@ const Login = () => {
     const [passwordError, setPasswordError] = useState("")
     const [emailError, setEmailError] = useState("")
     const [error, setError] = useState("")
+    const API_URL = import.meta.env.VITE_API_URL
 
     const enterEmail = (e) => {
         setEmail(e.target.value)
@@ -51,7 +52,7 @@ const Login = () => {
                     },
                     body: JSON.stringify(details)
                 }
-                const response = await fetch("http://localhost:3000/user/login", options)
+                const response = await fetch(`${API_URL}/user/login`, options)
                 const data = await response.json()
                 console.log(data)
                 console.log(data.role)

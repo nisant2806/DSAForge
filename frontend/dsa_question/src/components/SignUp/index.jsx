@@ -33,7 +33,7 @@ const Register = () => {
     const dispatchHandle = (e) => {
         dispatch({ type: "SET_FIELD", field: e.target.name, value: e.target.value })
     }
-    const API_URL = import.meta.env.API_URL
+    const API_URL = import.meta.env.VITE_API_URL
     const submitForm = async (e) => {
         e.preventDefault()
         if (!state.name || !state.email || !state.password || !state.state || !state.college_name) {
