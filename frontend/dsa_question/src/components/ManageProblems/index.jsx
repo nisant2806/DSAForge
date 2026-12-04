@@ -14,7 +14,7 @@ const ManageProblems = () => {
 
     const role = localStorage.getItem("role")
 
-
+    const API_URL = import.meta.env.API_URL
     useEffect(() => {
         const fetchProblems = async () => {
             try {
@@ -26,7 +26,7 @@ const ManageProblems = () => {
                         "Authorization": `Bearer ${token}`
                     }
                 }
-                const url = await fetch("http://localhost:3000/question", option)
+                const url = await fetch(`${API_URL}/question`, option)
                 const data = await url.json()
                 if (!url.ok) {
                     alert(data.message)

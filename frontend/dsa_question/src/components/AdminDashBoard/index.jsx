@@ -4,6 +4,7 @@ const AdminDashBoard = () => {
     const [userData, setUserData] = useState(null)
     const email = localStorage.getItem("email")
     const token = localStorage.getItem("token")
+    const API_URL = import.meta.env.API_URL
 
     useEffect(() => {
         const fetchDetails = async () => {
@@ -15,7 +16,7 @@ const AdminDashBoard = () => {
                         "Authorization": `Bearer ${token}`
                     }
                 }
-                const res = await fetch(`http://localhost:3000/user/get-user?email=${encodeURIComponent(email)}`, options)
+                const res = await fetch(`${API_URL}/user/get-user?email=${encodeURIComponent(email)}`, options)
                 const data = await res.json()
                 console.log(data)
                 if (res.ok) {

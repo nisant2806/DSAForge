@@ -33,7 +33,7 @@ const Register = () => {
     const dispatchHandle = (e) => {
         dispatch({ type: "SET_FIELD", field: e.target.name, value: e.target.value })
     }
-
+    const API_URL = import.meta.env.API_URL
     const submitForm = async (e) => {
         e.preventDefault()
         if (!state.name || !state.email || !state.password || !state.state || !state.college_name) {
@@ -64,7 +64,7 @@ const Register = () => {
                     },
                     body: JSON.stringify(details)
                 }
-                const url = "http://localhost:3000/user/add-user"
+                const url = `${API_URL}/user/add-user`
                 const response = await fetch(url, option)
                 const data = await response.json()
                 if (response.ok === true) {
