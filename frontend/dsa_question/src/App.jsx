@@ -20,7 +20,7 @@ const App = () => {
         <Header />
         <Routes>
           <Route path="/admin" element={<AdminDashBoard />} />
-          <Route path="/studash" element={<StudentDashboard />} />
+          <Route path="/" element={<StudentDashboard />} />
           <Route path="/problems" element={<Problems />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Register />} />
