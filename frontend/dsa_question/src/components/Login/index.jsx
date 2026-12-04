@@ -61,7 +61,7 @@ const Login = () => {
                     localStorage.setItem("email", email)
                     localStorage.setItem("role", data.role)
                     if (data.role === "student") {
-                        navigate("/studash")
+                        navigate("/")
                     } else if (data.role === "admin") {
                         navigate("/admin")
                     }
